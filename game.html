@@ -72,12 +72,29 @@
 
         .screen h1 {
           font-size: 3em;
-          margin-bottom: 20px;
+          margin-bottom: 15px;
           text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
           background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
           -webkit-background-clip: text;
           -webkit-text-fill-color: transparent;
           background-clip: text;
+        }
+
+        .welcome-message {
+          font-size: 1.8em;
+          font-weight: bold;
+          margin-bottom: 8px;
+          color: #ffda44;
+          text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+          font-family: 'Microsoft JhengHei', 'Noto Sans TC', 'Source Han Sans TC', sans-serif;
+        }
+
+        .welcome-subtitle {
+          font-size: 1.1em;
+          margin-bottom: 20px;
+          color: #ffffff;
+          opacity: 0.8;
+          font-style: italic;
         }
 
         .screen h2 {
@@ -231,6 +248,8 @@
             <div id="game-overlay">
                 <div id="menu-screen" class="screen">
                     <h1>TETRIS</h1>
+                    <div class="welcome-message">歡迎來到俄羅斯方塊</div>
+                    <div class="welcome-subtitle">Welcome to Tetris</div>
                     <button id="start-button">Start Game</button>
                 </div>
                 <div id="game-over-screen" class="screen hidden">
